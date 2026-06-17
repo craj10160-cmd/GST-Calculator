@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GST Calculator India</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">
+            GST <span>Calculator</span>
+        </div>
+
+        <nav>
+            <a href="#">Calculator</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <a href="https://digitalheroesco.com"
+           target="_blank"
+           class="hero-btn">
+           Built for Digital Heroes
+        </a>
+    </div>
+</header>
+
+<section class="container hero">
+
+    <div class="heading">
+        <h1>GST Calculator India</h1>
+        <p>Add or Remove GST instantly.</p>
+    </div>
+
+    <div class="developer-card">
+        <h3>Developed By</h3>
+        <p>Piyush Chauhan</p>
+        <p>rajput.p9528@gmail.com</p>
+    </div>
+
+</section>
+
+<main class="container grid">
+
+    <div class="card">
+
+        <div class="tabs">
+            <button class="tab active" id="addTab">
+                Add GST
+            </button>
+
+            <button class="tab" id="removeTab">
+                Remove GST
+            </button>
+        </div>
+
+        <div class="form-group">
+            <label>Amount (₹)</label>
+            <input
+                type="number"
+                id="amount"
+                value="1000"
+            >
+        </div>
+
+        <div class="form-group">
+            <label>GST Rate (%)</label>
+
+            <select id="gstRate">
+                <option value="5">5%</option>
+                <option value="12">12%</option>
+                <option value="18" selected>18%</option>
+                <option value="28">28%</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>GST Type</label>
+
+            <div class="radio-group">
+
+                <label class="radio-box">
+                    <input
+                        type="radio"
+                        name="gstType"
+                        value="cgst"
+                        checked
+                    >
+                    CGST + SGST
+                </label>
+
+                <label class="radio-box">
+                    <input
+                        type="radio"
+                        name="gstType"
+                        value="igst"
+                    >
+                    IGST
+                </label>
+
+            </div>
+        </div>
+
+        <button
+            class="calculate-btn"
+            onclick="calculateGST()">
+            Calculate GST
+        </button>
+
+    </div>
+
+    <div class="card summary">
+
+        <h2>Calculation Summary</h2>
+
+        <div class="big-total" id="totalAmount">
+            ₹1180.00
+        </div>
+
+        <div class="row">
+            <span>Base Amount</span>
+            <span id="baseAmount">₹1000.00</span>
+        </div>
+
+        <div class="row">
+            <span>GST Amount</span>
+            <span id="gstAmount">₹180.00</span>
+        </div>
+
+        <div class="row">
+            <span>CGST</span>
+            <span id="cgstAmount">₹90.00</span>
+        </div>
+
+        <div class="row">
+            <span>SGST</span>
+            <span id="sgstAmount">₹90.00</span>
+        </div>
+
+        <div class="row">
+            <span>IGST</span>
+            <span id="igstAmount">₹0.00</span>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        <h3>GST Calculator</h3>
+        <p>Simple GST calculator built using HTML, CSS & JavaScript.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
